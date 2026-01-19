@@ -1,0 +1,22 @@
+# Data
+data/
+raw_images/
+*.zip
+
+# Model artifacts
+*.keras
+*.h5
+*.ckpt
+
+# Experiment outputs
+experiments/
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# OS
+.DS_Store
