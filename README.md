@@ -184,9 +184,7 @@ experiments/<experiment\_name>/
 
 
 
-\- The baseline CNN outperformed the deeper Flatten-based model at convergence, indicating that increased model capacity can harm generalization under limited data.
-
-\- The Flatten-based model often achieved higher validation accuracy during the \*\*first training epoch\*\*, but this advantage did not persist as training progressed.
+\- The baseline CNN outperformed the deeper Flatten-based and GAP models at convergence, indicating that increased model capacity can harm generalization under limited data.
 
 \- Replacing Flatten with Global Average Pooling significantly reduced parameter count while maintaining comparable validation accuracy.
 
